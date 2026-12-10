@@ -1,0 +1,271 @@
+/* ==========================================================================
+   SITE 1101 — CALM RETRO CODE EDITOR THEME
+   Soft dark/light editor palettes, easy on the eyes, minimal visual noise
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Share+Tech+Mono&display=swap');
+
+:root,
+[data-theme="dark"] {
+  --bg-main: #0D0F10;
+  --bg-sidebar: #121517;
+  --bg-editor: #15191C;
+  --bg-inset: #101315;
+  --bg-hover: #1C2226;
+
+  --text-primary: #D4D8DC;
+  --text-muted: #768089;
+  --text-comment: #6A8A73;
+  --text-green: #58C97E;
+  --text-yellow: #D9B44A;
+  --text-danger: #E06C75;
+  --text-hash: #6A737D;
+
+  --border-subtle: #252B30;
+  --border-active: #47525C;
+  --border-accent: #D9B44A;
+  --border-danger: #E06C75;
+}
+
+[data-theme="light"] {
+  --bg-main: #EFECE6;
+  --bg-sidebar: #E6E3DC;
+  --bg-editor: #F8F6F1;
+  --bg-inset: #EFECE6;
+  --bg-hover: #E2DFD7;
+
+  --text-primary: #22262A;
+  --text-muted: #6A7077;
+  --text-comment: #4B7155;
+  --text-green: #1E7A42;
+  --text-yellow: #946800;
+  --text-danger: #B82A33;
+  --text-hash: #8C9298;
+
+  --border-subtle: #D2CEC4;
+  --border-active: #99958B;
+  --border-accent: #946800;
+  --border-danger: #B82A33;
+}
+
+[data-theme="crimson"] {
+  --bg-main: #060203;
+  --bg-sidebar: #0B0304;
+  --bg-editor: #100406;
+  --bg-inset: #080203;
+  --bg-hover: #1C070A;
+
+  --text-primary: #F4D0D5;
+  --text-muted: #9B5C65;
+  --text-comment: #C2414E;
+  --text-green: #EF4444;
+  --text-yellow: #F59E0B;
+  --text-danger: #FF2E4C;
+  --text-hash: #6E3239;
+
+  --border-subtle: #380D13;
+  --border-active: #991B1B;
+  --border-accent: #EF4444;
+  --border-danger: #FF2E4C;
+}
+
+[data-theme="cyber"] {
+  --bg-main: #060B14;
+  --bg-sidebar: #09111E;
+  --bg-editor: #0D1626;
+  --bg-inset: #070D18;
+  --bg-hover: #142238;
+
+  --text-primary: #D8ECFF;
+  --text-muted: #6B89A8;
+  --text-comment: #38BDF8;
+  --text-green: #22D3EE;
+  --text-yellow: #F472B6;
+  --text-danger: #FB7185;
+  --text-hash: #4B6584;
+
+  --border-subtle: #1B2E4B;
+  --border-active: #38BDF8;
+  --border-accent: #F472B6;
+  --border-danger: #FB7185;
+}
+
+[data-theme="amber"] {
+  --bg-main: #0D0903;
+  --bg-sidebar: #140E05;
+  --bg-editor: #191206;
+  --bg-inset: #100B04;
+  --bg-hover: #241A09;
+
+  --text-primary: #F7D388;
+  --text-muted: #9E7C42;
+  --text-comment: #D99B26;
+  --text-green: #FFB000;
+  --text-yellow: #FFD166;
+  --text-danger: #FF5C5C;
+  --text-hash: #735728;
+
+  --border-subtle: #38280F;
+  --border-active: #B87B14;
+  --border-accent: #FFB000;
+  --border-danger: #FF5C5C;
+}
+
+[data-theme="matrix"] {
+  --bg-main: #030904;
+  --bg-sidebar: #061008;
+  --bg-editor: #08150B;
+  --bg-inset: #040C05;
+  --bg-hover: #0E2212;
+
+  --text-primary: #C8FACC;
+  --text-muted: #4D8B55;
+  --text-comment: #22C55E;
+  --text-green: #00FF66;
+  --text-yellow: #A3E635;
+  --text-danger: #F87171;
+  --text-hash: #2E6137;
+
+  --border-subtle: #13351A;
+  --border-active: #22C55E;
+  --border-accent: #00FF66;
+  --border-danger: #F87171;
+}
+
+[data-theme="nord"] {
+  --bg-main: #1C212B;
+  --bg-sidebar: #222834;
+  --bg-editor: #272E3B;
+  --bg-inset: #1F2530;
+  --bg-hover: #303949;
+
+  --text-primary: #E5E9F0;
+  --text-muted: #8892A4;
+  --text-comment: #81A1C1;
+  --text-green: #88C0D0;
+  --text-yellow: #EBCB8B;
+  --text-danger: #BF616A;
+  --text-hash: #616E88;
+
+  --border-subtle: #374052;
+  --border-active: #88C0D0;
+  --border-accent: #EBCB8B;
+  --border-danger: #BF616A;
+}
+
+:root {
+  --font-mono: 'IBM Plex Mono', 'Share Tech Mono', 'Courier New', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+html {
+  font-size: 15px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  cursor: crosshair;
+}
+
+a,
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+input,
+textarea {
+  cursor: text;
+}
+
+::selection {
+  background: var(--text-green);
+  color: var(--bg-main);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+}
+
+h1 { font-size: 1.15rem; }
+h2 { font-size: 0.98rem; }
+h3 { font-size: 0.9rem; }
+
+p {
+  margin: 0 0 0.65rem 0;
+}
+
+a {
+  color: var(--text-yellow);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--text-green);
+  text-decoration: underline;
+  outline: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 1px solid var(--text-yellow);
+  outline-offset: 2px;
+}
+
+code,
+pre {
+  font-family: var(--font-mono);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.blink-cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 1em;
+  background-color: var(--text-green);
+  vertical-align: text-bottom;
+  margin-left: 4px;
+  animation: editor-blink 1.1s steps(2, start) infinite;
+}
+
+@keyframes editor-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blink-cursor { animation: none; }
+}

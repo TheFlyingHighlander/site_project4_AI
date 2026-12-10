@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>projects.html — SITE 1101</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/intro.css">
+  <script defer src="js/data-loader.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/shell.js"></script>
+  <script defer src="js/intro.js"></script>
+  <script defer src="js/friends.js"></script>
+  <script defer src="js/projects.js"></script>
+</head>
+<body data-page="projects">
+  <div class="os-shell">
+    <header class="os-topbar">
+      <div class="os-brand">
+        <span class="os-brand-tag">SITE_1101</span>
+        <span>portfolio/projects.html</span>
+      </div>
+      <div class="os-topbar-controls">
+        <span id="topbar-hud" class="hud-pill" aria-live="polite">LVL 01 | 0 XP</span>
+        <button id="replay-btn" type="button" class="px-btn px-btn--sm px-btn--danger" title="Play the 23.exe bug game">[PLAY]</button>
+        <button id="theme-toggle-btn" type="button" class="px-btn px-btn--sm">[THEME:DARK]</button>
+        <button id="mobile-nav-toggle" type="button" class="px-btn px-btn--sm mobile-nav-toggle" aria-expanded="false" aria-controls="explorer-sidebar">[FILES]</button>
+      </div>
+    </header>
+
+    <div class="os-workspace">
+      <aside id="explorer-sidebar" class="explorer-sidebar" aria-label="Explorer">
+        <div class="explorer-title">EXPLORER</div>
+        <div class="explorer-folder">v portfolio/</div>
+        <nav aria-label="Primary Navigation">
+          <ul class="explorer-nav">
+            <li><a class="explorer-link" data-nav="home" href="index.html"><span><span class="nav-caret">&nbsp;</span> index.html</span><span class="explorer-ext">HOME</span></a></li>
+            <li><a class="explorer-link" data-nav="about" href="about.html"><span><span class="nav-caret">&nbsp;</span> about.html</span><span class="explorer-ext">ABOUT</span></a></li>
+            <li><a class="explorer-link" data-nav="projects" href="projects.html"><span><span class="nav-caret">&nbsp;</span> projects.html</span><span class="explorer-ext">WORK</span></a></li>
+            <li><a class="explorer-link" data-nav="terminal" href="terminal.html"><span><span class="nav-caret">&nbsp;</span> terminal.sh</span><span class="explorer-ext">SH</span></a></li>
+            <li><button id="explorer-game-btn" type="button" class="explorer-link explorer-link--btn"><span><span class="nav-caret">&nbsp;</span> 23.exe</span><span class="explorer-ext">EXE</span></button></li>
+          </ul>
+        </nav>
+        <button id="explorer-secret-btn" type="button" class="explorer-secret-btn">&gt; .secret.sys</button>
+      </aside>
+
+      <div class="editor-pane">
+        <div class="editor-tabs" role="tablist" aria-label="Open tabs">
+          <a class="editor-tab" data-nav="home" href="index.html">index.html</a>
+          <a class="editor-tab" data-nav="about" href="about.html">about.html</a>
+          <a class="editor-tab" data-nav="projects" href="projects.html">projects.html</a>
+          <a class="editor-tab" data-nav="terminal" href="terminal.html">terminal.sh</a>
+        </div>
+        <div class="editor-breadcrumb">portfolio &gt; projects.html</div>
+
+        <div class="editor-body">
+          <div id="line-gutter" class="line-gutter" aria-hidden="true"></div>
+          <main class="os-main">
+            <section class="code-block" aria-labelledby="projects-heading">
+              <div class="block-bar">
+                <span id="projects-heading" class="block-comment">// projects<span class="blink-cursor" aria-hidden="true"></span></span>
+              </div>
+            </section>
+
+            <section id="projects-grid" class="projects-grid" aria-label="Projects list"></section>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+    <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+    <div id="quest-modal-backdrop" class="retro-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-quest-title">
+      <div class="retro-modal">
+        <div class="block-bar">
+          <h2 id="modal-quest-title" style="margin:0;">project</h2>
+          <button id="modal-close-btn" type="button" class="px-btn px-btn--sm px-btn--danger">[x]</button>
+        </div>
+        <div id="modal-quest-body"></div>
+      </div>
+    </div>
+
+    <footer class="os-statusbar">
+      <div class="statusbar-left">
+        <span class="status-branch">main</span>
+        <span id="status-pos">Ln 1, Col 1</span>
+        <span id="status-msg" class="statusbar-hide-sm">ready</span>
+      </div>
+      <div class="statusbar-right">
+        <span class="statusbar-hide-sm">UTF-8</span>
+        <span class="statusbar-hide-sm">HTML</span>
+        <div id="binary-clock" class="binary-clock" title="Real-time 6-bit Binary Clock">
+          <span class="binary-clock-label">BIN</span>
+          <span id="clock-hours-bits" class="binary-group" aria-hidden="true"></span>
+          <span>:</span>
+          <span id="clock-mins-bits" class="binary-group" aria-hidden="true"></span>
+          <span id="clock-digital" class="binary-digital">00:00</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
